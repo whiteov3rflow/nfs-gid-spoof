@@ -31,7 +31,7 @@ sudo yum install nfs-utils gcc
 ### Basic Syntax
 
 ```bash
-sudo python3 nfs.py -s <NFS_SHARE> -g <TARGET_GID> -d <TARGET_DIRECTORY>
+sudo python3 gid_spoofer.py  -s <NFS_SHARE> -g <TARGET_GID> -d <TARGET_DIRECTORY>
 ```
 
 ### Options
@@ -46,17 +46,17 @@ sudo python3 nfs.py -s <NFS_SHARE> -g <TARGET_GID> -d <TARGET_DIRECTORY>
 
 Basic usage with automatic cleanup:
 ```bash
-sudo python3 nfs.py -s 192.168.100.2:/srv/web.fries.htb -g 59605603 -d /shared
+sudo python3 gid_spoofer.py  -s 192.168.100.2:/srv/web.fries.htb -g 59605603 -d /shared
 ```
 
 With custom mount point:
 ```bash
-sudo python3 nfs.py -s 10.10.10.10:/export -g 1000 -d /tmp -m /mnt/custom
+sudo python3 gid_spoofer.py  -s 10.10.10.10:/export -g 1000 -d /tmp -m /mnt/custom
 ```
 
 Keep environment after exploitation for manual inspection:
 ```bash
-sudo python3 nfs.py -s 192.168.100.2:/srv/web -g 1000 -d /shared --no-cleanup
+sudo python3 gid_spoofer.py  -s 192.168.100.2:/srv/web -g 1000 -d /shared --no-cleanup
 ```
 
 ## How It Works
